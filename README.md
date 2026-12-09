@@ -1,4 +1,4 @@
-Provided here is a portion of the code for Interpretable & Fine-grained Novelty Detection via LLM Embedding (https://arxiv.org/abs/2611.37230).
+Provided here is a portion of the code for Interpretable & Fine-grained Novelty Detection via LLM Embedding ([arxiv](https://arxiv.org/abs/2611.37230)).
 
 We do not provide the raw datasets that are obtained from external databases for this experiment. Nevertheless, we provide the cleaned and transformed dataset for the experiment. 
 The code is structured as follows: 
@@ -34,7 +34,7 @@ The code is structured as follows:
 ```
 
 
-The Zenodo ZIP contains the following:
+The Zenodo ZIP ([10.5281/zenodo.24814132](https://doi.org/10.5281/zenodo.24814132)) contains the following:
 ```
 zenodo_data.zip
 ├── README.txt

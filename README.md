@@ -2,7 +2,8 @@ Provided here is a portion of the code for Interpretable & Fine-grained Novelty 
 
 We do not provide the raw datasets that are obtained from external databases for this experiment. Nevertheless, we provide the cleaned and transformed dataset for the experiment. 
 The code is structured as follows: 
-.
+
+```
 ├── requirements.txt
 ├── hhmi/                      HHMI test
 │   ├── README.md
@@ -30,11 +31,11 @@ The code is structured as follows:
         └── case_NN_<pmid>/    12 folders: what the annotator saw
             ├── README.md
             └── neighbours.csv
+```
 
 
-
-Zenodo ZIP:
-
+The Zenodo ZIP contains the following:
+```
 zenodo_data.zip
 ├── README.txt
 ├── hhmi/
@@ -67,3 +68,4 @@ zenodo_data.zip
         ├── records.jsonl        PubMed records, with head authors
         ├── extractions.jsonl    DeepSeek sentences (abs: abstract, ft: full text)
         └── vectors.npz          optional: precomputed vectors
+```
